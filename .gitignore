@@ -1,0 +1,16 @@
+# Secrets
+.streamlit/secrets.toml
+
+# PDF original (puede ser pesado)
+data/pci_dss_v4.pdf
+
+# Chunks procesados (se regeneran automáticamente)
+data/chunks.pkl
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+.venv/
